@@ -1,0 +1,5 @@
+Moved: image1.jpg
+Moved: image2.jpg
+Moved: photo.jpg
+
+All JPG files moved successfully!
